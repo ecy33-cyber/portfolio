@@ -3,7 +3,6 @@ layout: project
 title: Bridge Truss Design
 description: Bridge Design Proposal
 technologies:
-  None
 featured: false   # change to true to always show this project on your home page
 image: #TODO: GET/MAKE A RELATED IMAGE
 imagealt: #TODO: DESCRIBE IMAGE ABOVE
