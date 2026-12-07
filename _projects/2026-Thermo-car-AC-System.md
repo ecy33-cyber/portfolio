@@ -52,3 +52,6 @@ After calculating the enthalpy to determine T<sub>2</sub>, I looked at the super
 
 ## Changes to adapt system
 
+![]({{ "assets/images/Thermo final project part D.png" | relative_url }}){: banner width=100%}  
+
+Many things need to change to adapt this system to run on R-1234yf. The lower refrigeration effect means the system requires 33.65% more mass per second, and a 14.48% larger compressor displacement volume, as the coolant's volumetric flow rate increases by that amount as well, assuming volumetric efficiency and compressor speed stay constant. Meanwhile, the compressor power must increase by 0.19 kW, from 1.79 kW to 1.98 kW and our Coefficient of Performance decreases from 3.63 to 3.29. The heat rejected by the condenser increases, from 8.29 kW to 8.48 kW, and both the condenser and the evaporator pressures change: the condenser pressure decreases by 0.169 bar, while the evaporator pressure increases by 1.04 bar. Based on my calculations, the compressor and the expansion valve may need to be changed to accomodate this new coolant. The compressor needs increased power and volume to pump this coolant effectively, and the expansion valve must actually release a higher pressure gas than it does currently to maintain the heat pump cycle. Overall, changing to this new coolant seems to require a good deal of work for a less effective active fluid.
