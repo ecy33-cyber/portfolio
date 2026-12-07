@@ -42,6 +42,8 @@ State: Given
 State 2s:  
 Entropy: Assuming isentropic compression: same as s1  
 Pressure: given isobaric condensation: same as p3  
-$h<sub>2s</sub>:  
+h<sub>2s</sub>:  
+First, found values of gaseous and liquid entropy (s<sub>g</sub> and s<sub>f</sub> respectively) by interpolation on mixture table 
+$s_f = s_f(13 bar)*(13.02 bar-13 bar)/(13.2 bar-13 bar)+s_f(13.2 bar)*(1-(13.02 bar-13 bar)/(13.2 bar-13 bar)) = (1.2309 kJ/kgK)(0.9)+(1.2338 kJ/kgK)(0.1) = 1.23119 kJ/kgK$
 All values thus far were found on the liquid-vapor mixture table for R-1234yf.  
 At this point, values are calculated from  
