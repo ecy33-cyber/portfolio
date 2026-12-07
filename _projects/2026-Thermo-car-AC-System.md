@@ -25,8 +25,8 @@ imagealt: DESCRIBE NEW IMATE
 |State|Pressure (bar)|Temperature(degrees Celcius)/Phase|Enthalpy (~0.01 kJ/kg)|Entropy (kJ/kgK)|Specific volume(m^3/kg)|Quality (to 5 sig. figs)|
 |---|---|---|---|---|---|
 |1|3.73|5|366.52|1.5989|0.0482||
-|2s|13.02|FIND TEMP|388.59|15989|||
-|2|13.02||
+|2s|13.02|FIND TEMP|388.59|1.5989|||
+|2|13.02|FIND TEMP|395.94||||
 |3|13.02|50|269.85||||
 |4|3.73|5|269.85|||0.39585|
 
