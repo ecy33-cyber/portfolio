@@ -19,6 +19,9 @@ imagealt: DESCRIBE NEW IMATE
 ![]({{ "assets/images/Thermo final project part B2.png" | relative_url }}){: banner width=100%}  
 ![]({{ "assets/images/Thermo final project part B3.png" | relative_url }}){: banner width=100%}
 
+### Table of thermodynamic states
+
+
 |State|Pressure (bar)|Temperature (degrees Celcius)|Enthalpy (kJ/kg)|Entropy (kJ/kgK)|Specific volume (m^3/kg)|Quality|Phase|
 |---|---|---|---|---|---|---|
 |1|3.73|5|366.52|1.5989|0.0482|-|Gas, sat.|
@@ -27,31 +30,5 @@ imagealt: DESCRIBE NEW IMATE
 |3|13.02|50|269.85|-|-|-|Liquid, sat.|
 |4|3.73|5|269.85|-|-|0.39585|Mix, sat.|
 
-State 1:
-Temperature: Given  
-Pressure: from table directly  
-Enthalpy: from table directly  
-Specific volume: from table directly  
-Entropy: from table directly  
-State: Given  
-State 3:  
-Temperature: Given  
-Pressure: from table directly  
-Enthalpy: from table directly  
-State: Given  
-State 2s:  
-Entropy: Assuming isentropic compression: same as s1  
-Pressure: given isobaric condensation: same as p3  
-Finding h<sub>2s</sub>:  
-First, found values of gaseous and liquid entropy (s<sub>g</sub> and s<sub>f</sub> respectively) by interpolation on mixture table  
-
-$`s_f = s_f(13 bar)*(13.02 bar-13 bar)/(13.2 bar-13 bar)+s_f(13.2 bar)*(1-(13.02 bar-13 bar)/(13.2 bar-13 bar)) = (1.2309 kJ/kgK)(0.9)+(1.2338 kJ/kgK)(0.1) = 1.23119 kJ/kgK`$ 
-$`s_g = s_g(13 bar)*(0.9)/(13.2 bar-13 bar)+s_g(13.2 bar)*(0.1) = (1.6092 kJ/kgK)(0.9)+(1.6093 kJ/kgK)(0.1) = 1.60921 kJ/kgK`$  
-Similarly, found values for h and determined T<sub>2s</sub>:  
-$`h_f = (269.73 kJ/kg)(0.9)+(270.7084 kJ/kg)(0.1) = 269.8327 kJ/kg`$  
-$`h_g = (391.9461 kJ/kg)(0.9)+(392.2233 kJ/kg)(0.1) = 391.9738 kJ/kg`$  
-$`T = (49.92◦C)*(0.9)+(50.56)*(0.1) = 49.98◦C`$  
-Determined quality of mixture using entropy:  
-$`x_2s = (s_2s - s_f)/(s_g - s_f) = 0.972197`$  
-Used quality to determine h<sub>2s</sub>:  
-$`h_2s = (h_g)*(x_2s)+(h_f)(1-x_2s) = 391.9738 kJ/kg * 0.972197 + 269.8327 kJ/kg * 0.027803 = 388.578  kJ/kg`$
+Important note on State 2:\
+After calculating the enthalpy to determine T<sub>2</sub>, I looked at the superheated gas tables, and realized that, based on the enthalpy, T<sub>2</sub> would fall between 50◦C and 55◦C. At P<sub>2</sub>, however, it was impossible to linearly interpolate between 13 bar and 14 bar, due to the fact that T<sub>sat</sub> at 14 bar is 53.06◦C, and did not record enthalpy values at 50◦C. As such, because P<sub>2</sub> = 13.02, I thought it reasonable to approximate P<sub>2</sub> to 13 bar for this calculation, likely lowering the predicted temperature slightly.
