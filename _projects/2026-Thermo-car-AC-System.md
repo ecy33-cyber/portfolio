@@ -4,7 +4,7 @@ title: Automobile Air-Conditioning System
 description: Redesign of existing AC system
 technologies:
 featured: false   # change to true to always show this project on your home page
-image: #TODO: GET NEW IMAGE #◦
+image: #TODO: GET NEW IMAGE #◦C
 imagealt: DESCRIBE NEW IMATE
 ---
 
@@ -13,9 +13,9 @@ imagealt: DESCRIBE NEW IMATE
 ## R-1234yf refrigerant cycle pressure calculations
 
 State 1 & 2: Saturated gas at 5 degrees Celcius (Celcius)  
-$P1 = P4 = Psat(5◦C) = 3.73 bar absolute (bar)$  
+$`P1 = P4 = Psat(5◦C) = 3.73 bar absolute (bar)$`  
 State 2 & 3: Saturated liquid at 50 Celcius  
-$P1 = P4 = Psat(5◦C) = 13.02 bar$  
+$`P1 = P4 = Psat(5◦C) = 13.02 bar$`  
 
 ## Thermodynamic states table
 
@@ -42,8 +42,16 @@ State: Given
 State 2s:  
 Entropy: Assuming isentropic compression: same as s1  
 Pressure: given isobaric condensation: same as p3  
-h<sub>2s</sub>:  
-First, found values of gaseous and liquid entropy (s<sub>g</sub> and s<sub>f</sub> respectively) by interpolation on mixture table 
-$s_f = s_f(13 bar)*(13.02 bar-13 bar)/(13.2 bar-13 bar)+s_f(13.2 bar)*(1-(13.02 bar-13 bar)/(13.2 bar-13 bar)) = (1.2309 kJ/kgK)(0.9)+(1.2338 kJ/kgK)(0.1) = 1.23119 kJ/kgK$
-All values thus far were found on the liquid-vapor mixture table for R-1234yf.  
-At this point, values are calculated from  
+Finding h<sub>2s</sub>:  
+First, found values of gaseous and liquid entropy (s<sub>g</sub> and s<sub>f</sub> respectively) by interpolation on mixture table  
+
+$`s_f = s_f(13 bar)*(13.02 bar-13 bar)/(13.2 bar-13 bar)+s_f(13.2 bar)*(1-(13.02 bar-13 bar)/(13.2 bar-13 bar)) = (1.2309 kJ/kgK)(0.9)+(1.2338 kJ/kgK)(0.1) = 1.23119 kJ/kgK`$ 
+$`s_g = s_g(13 bar)*(0.9)/(13.2 bar-13 bar)+s_g(13.2 bar)*(0.1) = (1.6092 kJ/kgK)(0.9)+(1.6093 kJ/kgK)(0.1) = 1.60921 kJ/kgK`$  
+Similarly, found values for h and determined T<sub>2s</sub>:  
+$`h_f = (269.73 kJ/kg)(0.9)+(270.7084 kJ/kg)(0.1) = 269.8327 kJ/kg`$  
+$`h_g = (391.9461 kJ/kg)(0.9)+(392.2233 kJ/kg)(0.1) = 391.9738 kJ/kg`$  
+$`T = (49.92◦C)*(0.9)+(50.56)*(0.1) = 49.98◦C`$  
+Determined quality of mixture using entropy:  
+$`x_2s = (s_2s - s_f)/(s_g - s_f) = 0.972197`$  
+Used quality to determine h<sub>2s</sub>:  
+$`h_2s = (h_g)*(x_2s)+(h_f)(1-x_2s) = 391.9738 kJ/kg * 0.972197 + 269.8327 kJ/kg * 0.027803 = 388.578  kJ/kg`$
