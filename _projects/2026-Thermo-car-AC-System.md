@@ -10,19 +10,19 @@ imagealt: DESCRIBE NEW IMATE
 
 
 
-## R-1234yf refrigerant cycle pressure calculations
+## R-1234yf refrigerant cycle pressure calculations (Part A)
+![Pressure calculations]({{ "/assets/images/Thermo final project part A.png" | relative_url }}){: banner width=100%}
 
-State 1 & 2: Saturated gas at 5 degrees Celcius (Celcius)  
-$`P1 = P4 = Psat(5◦C) = 3.73 bar absolute (bar)$`  
-State 2 & 3: Saturated liquid at 50 Celcius  
-$`P1 = P4 = Psat(5◦C) = 13.02 bar$`  
 
-## Thermodynamic states table
+## Thermodynamic states calculation
+![]({{ "assets/images/Thermo final project Part B1.png" | relative_url }}){: banner width=100%}  
+![]({{ "assets/images/Thermo final project part B2.png" | relative_url }}){: banner width=100%}  
+![]({{ "assets/images/Thermo final project part B3.png" | relative_url }}){: banner width=100%}
 
-|State|Pressure (bar)|Temperature(degrees Celcius)|Enthalpy (~0.01 kJ/kg)|Entropy (kJ/kgK)|Specific volume(m^3/kg)|Quality (to 5 sig. figs)|Phase|
+|State|Pressure (bar)|Temperature (degrees Celcius)|Enthalpy (kJ/kg)|Entropy (kJ/kgK)|Specific volume (m^3/kg)|Quality|Phase|
 |---|---|---|---|---|---|---|
 |1|3.73|5|366.52|1.5989|0.0482|-|Gas, sat.|
-|2s|13.02|49.98|388.59|1.5989|-|-|Mix, sat.|
+|2s|13.02|49.98|388.59|1.5989|-|0.972197|Mix, sat.|
 |2|13.02|53.12|395.94|-|-|-|Gas, superheated|
 |3|13.02|50|269.85|-|-|-|Liquid, sat.|
 |4|3.73|5|269.85|-|-|0.39585|Mix, sat.|
