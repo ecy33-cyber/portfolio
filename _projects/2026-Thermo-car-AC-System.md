@@ -28,20 +28,20 @@ $P1 = P4 = Psat(5◦C) = 13.02 bar$
 |4|3.73|5|269.85|-|-|0.39585|Mix, sat.|
 
 State 1:
-Temperature: Given
-Pressure: from table directly
-Enthalpy: from table directly
-Specific volume: from table directly
-Entropy: from table directly
-State: Given
-State 3:
-Temperature: Given
-Pressure: from table directly
-Enthalpy: from table directly
-State: Given
-State 2s:
-Entropy: Assuming isentropic compression: same as s1
-Pressure: given isobaric condensation: same as p3
-$h<sub>2s</sub>:
-All values thus far were found on the liquid-vapor mixture table for R-1234yf.
-At this point, values are calculated from
+Temperature: Given  
+Pressure: from table directly  
+Enthalpy: from table directly  
+Specific volume: from table directly  
+Entropy: from table directly  
+State: Given  
+State 3:  
+Temperature: Given  
+Pressure: from table directly  
+Enthalpy: from table directly  
+State: Given  
+State 2s:  
+Entropy: Assuming isentropic compression: same as s1  
+Pressure: given isobaric condensation: same as p3  
+$h<sub>2s</sub>:  
+All values thus far were found on the liquid-vapor mixture table for R-1234yf.  
+At this point, values are calculated from  
