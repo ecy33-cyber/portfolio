@@ -12,14 +12,10 @@ imagealt: DESCRIBE NEW IMATE
 
 1. R-1234yf refrigerant cycle pressure calculations
 
-        State 1: Saturated gas at 5 degrees Celcius (Celcius) 
+        State 1 & 2: Saturated gas at 5 degrees Celcius (Celcius) 
                 $P1 = P4 = Psat(5◦C) = 3.73 bar absolute (bar)$
-        State 3: Saturated liquid at 50 Celcius
-                Pressure: 13.02 bar, found on saturated mixture table.
-        State 2: Superheated gas
-                Pressure: 13.02 bar, known because coolant lines and condenser are approximately isobaric, so the pressure is equal at states 2 and 3.
-        State 4: Saturated mixture
-                Pressure: 3.73 bar, known because coolant lines and evaporator are approximately isobaric, so the pressure is equal at states 1 and 4.
+        State 2 & 3: Saturated liquid at 50 Celcius
+                $P1 = P4 = Psat(5◦C) = 13.02 bar
 
 2. Thermodynamic states (All values at table accuracy or approximated to 2 decimal places, cells blank where unnecessary for calculations)
 
