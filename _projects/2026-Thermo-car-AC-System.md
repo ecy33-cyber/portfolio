@@ -23,13 +23,13 @@ imagealt: DESCRIBE NEW IMATE
 
 2. Thermodynamic states (All values at table accuracy or approximated to 2 decimal places, cells blank where unnecessary for calculations)
 
-|State|Pressure (bar)|Temperature(degrees Celcius)/Phase|Enthalpy (~0.01 kJ/kg)|Entropy (kJ/kgK)|Specific volume(m^3/kg)|Quality (to 5 sig. figs)|
-|---|---|---|---|---|---|
-|1|3.73|5|366.52|1.5989|0.0482||
-|2s|13.02|FIND TEMP|388.59|1.5989|||
-|2|13.02|FIND TEMP|395.94||||
-|3|13.02|50|269.85||||
-|4|3.73|5|269.85|||0.39585|
+|State|Pressure (bar)|Temperature(degrees Celcius)/Phase|Enthalpy (~0.01 kJ/kg)|Entropy (kJ/kgK)|Specific volume(m^3/kg)|Quality (to 5 sig. figs)|State|
+|---|---|---|---|---|---|---|
+|1|3.73|5|366.52|1.5989|0.0482||Gas, sat.|
+|2s|13.02|49.98|388.59|1.5989|||Mix, sat.|
+|2|13.02|53.12|395.94||||Gas, superheated|
+|3|13.02|50|269.85||||Liquid, sat.|
+|4|3.73|5|269.85|||0.39585|Mix, sat.|
 
         State 1:
                 h1: 366.52 kJ/kg
