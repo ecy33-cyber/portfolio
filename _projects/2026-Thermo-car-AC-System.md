@@ -4,8 +4,8 @@ title: Automobile Air-Conditioning System
 description: Redesign of existing AC system
 technologies:
 featured: false   # change to true to always show this project on your home page
-image: #TODO: GET NEW IMAGE #◦C
-imagealt: DESCRIBE NEW IMATE
+image: assets/images/Cover photo.png
+imagealt: A T-s diagram of a vapor-compression heat pump, and a model of the system.
 ---
 
 
