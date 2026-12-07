@@ -32,3 +32,23 @@ imagealt: DESCRIBE NEW IMATE
 
 Important note on State 2:\
 After calculating the enthalpy to determine T<sub>2</sub>, I looked at the superheated gas tables, and realized that, based on the enthalpy, T<sub>2</sub> would fall between 50◦C and 55◦C. At P<sub>2</sub>, however, it was impossible to linearly interpolate between 13 bar and 14 bar, due to the fact that T<sub>sat</sub> at 14 bar is 53.06◦C, and did not record enthalpy values at 50◦C. As such, because P<sub>2</sub> = 13.02, I thought it reasonable to approximate P<sub>2</sub> to 13 bar for this calculation, likely lowering the predicted temperature slightly.
+
+## Performance Quantity calculations
+![]({{ "assets/images/Thermo final project part C1.png" | relative_url }}){: banner width=100%}  
+![]({{ "assets/images/Thermo final project part C2.png" | relative_url }}){: banner width=100%}  
+
+|Quantity|R-134a|R-1234yf|
+|---|---|---|
+|Evaporator pressure (bar absolute)|3.626|3.73|
+|Condenser pressure|13.189|13.02|
+|refrigeration effect (kJ/kg)|129.2|96.67|
+|mass flow rate (kg/s)|0.05031|0.06723|
+|compressor discharge enthalpy (kJ/kg)|286.22|395.931|
+|compressor power (kW)|1.79|1.98|
+|Coefficient of Performance|3.63|3.29|
+|condenser heat rejection (kW)|8.29|8.48|
+|compressor inlet volume flow (m^3/h)|10.19|11.67|
+|compressor pressure ratio|3.64|3.49|
+
+## Changes to adapt system
+
