@@ -10,14 +10,14 @@ imagealt: DESCRIBE NEW IMATE
 
 
 
-1. R-1234yf refrigerant cycle pressure calculations
+##1. R-1234yf refrigerant cycle pressure calculations
 
 State 1 & 2: Saturated gas at 5 degrees Celcius (Celcius) 
 $P1 = P4 = Psat(5◦C) = 3.73 bar absolute (bar)$
 State 2 & 3: Saturated liquid at 50 Celcius
 $P1 = P4 = Psat(5◦C) = 13.02 bar$
 
-2. Thermodynamic states (All values at table accuracy or approximated to 2 decimal places, cells blank where unnecessary for calculations)
+##2. Thermodynamic states (All values at table accuracy or approximated to 2 decimal places, cells blank where unnecessary for calculations)
 
 |State|Pressure (bar)|Temperature(degrees Celcius)|Enthalpy (~0.01 kJ/kg)|Entropy (kJ/kgK)|Specific volume(m^3/kg)|Quality (to 5 sig. figs)|Phase|
 |---|---|---|---|---|---|---|
@@ -42,6 +42,6 @@ $P1 = P4 = Psat(5◦C) = 13.02 bar$
         State 2s:
                 Entropy: Assuming isentropic compression: same as s1
                 Pressure: given isobaric condensation: same as p3
-                h<sub>2s</sub>:
+                $h<sub>2s</sub>:
         All values thus far were found on the liquid-vapor mixture table for R-1234yf.
         At this point, values are calculated from
