@@ -21,15 +21,18 @@ imagealt: DESCRIBE NEW IMATE
         State 4: Saturated mixture
                 Pressure: 3.73 bar, known because coolant lines and evaporator are approximately isobaric, so the pressure is equal at states 1 and 4.
 
-2. Thermodynamic states
-|State|Pressure (bar)|Temperature(degrees Celcius)/Phase|Enthalpy (kJ)|Entropy (kJ/K) (if necessary)|Specific volume(m^3/kg) (if necessary)|
+2. Thermodynamic states (All values at table accuracy or approximated to 2 decimal places, cells blank where unnecessary for calculations)
+|State|Pressure (bar)|Temperature(degrees Celcius)/Phase|Enthalpy (~0.01 kJ/kg)|Entropy (kJ/kgK)|Specific volume(m^3/kg)|Quality (to 5 sig. figs)|
 |---|---|---|---|---|---|
-|1|3.73|Saturated gas|
-|2|
-|3|
-|4|
+|1|3.73|5|366.52|1.5989|0.0482||
+|2s|13.02|FIND TEMP|388.59|15989|||
+|2|13.02||
+|3|13.02|50|269.85||||
+|4|3.73|5|269.85|||0.39585|
+
         State 1:
                 h1: 366.52 kJ/kg
+                H1: h1*
                 s1: 1.5989 kJ/kgK
                 v1: 0.0482 m^3/kg
         State 3:
