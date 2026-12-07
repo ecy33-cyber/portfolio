@@ -22,6 +22,7 @@ imagealt: DESCRIBE NEW IMATE
                 Pressure: 3.73 bar, known because coolant lines and evaporator are approximately isobaric, so the pressure is equal at states 1 and 4.
 
 2. Thermodynamic states (All values at table accuracy or approximated to 2 decimal places, cells blank where unnecessary for calculations)
+
 |State|Pressure (bar)|Temperature(degrees Celcius)/Phase|Enthalpy (~0.01 kJ/kg)|Entropy (kJ/kgK)|Specific volume(m^3/kg)|Quality (to 5 sig. figs)|
 |---|---|---|---|---|---|
 |1|3.73|5|366.52|1.5989|0.0482||
