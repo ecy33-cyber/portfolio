@@ -37,4 +37,8 @@ These are the prompts I used and answers I received:
 ![Table provided to the AI]({{ "assets/images/AI 1.png" | relative_url }}){: banner width=100%}
 ![Table provided to the AI]({{ "assets/images/AI 2.png" | relative_url }}){: banner width=100%}
 ![Table provided to the AI]({{ "assets/images/AI 3.png" | relative_url }}){: banner width=100%}
-![Table provided to the AI]({{ "assets/images/AI 4.png" | relative_url }}){: banner width=100%}
+![Table provided to the AI]({{ "assets/images/AI 4.png" | relative_url }}){: banner width=100%}  
+
+After recieving these responses, I have verified that they are correct to at least 0.5 by checking with Desmos as well:  
+![Desmos's sums for each of the columns]({{ "assets/images/Load calcuations 2.png" | relative_url }}){: banner width=100%}
+Given the magnitude of later apparent mistakes, I do not believe that this difference was significant.
