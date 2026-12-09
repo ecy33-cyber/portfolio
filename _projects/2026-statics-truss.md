@@ -41,4 +41,6 @@ These are the prompts I used and answers I received:
 
 After recieving these responses, I have verified that they are correct to at least 0.5 by checking with Desmos as well:  
 ![Desmos's sums for each of the columns]({{ "assets/images/Load calcuations 2.png" | relative_url }}){: banner width=100%}
-Given the magnitude of later apparent mistakes, I do not believe that this difference was significant.
+Given the magnitude of later apparent mistakes, I do not believe that this difference was significant. As such, I used them for my displacement equation. For my stress equation, I chose to use member GH for my calculation, as it passed directly over the load point and clearly scaled most dramatically with increased weight. This may have been an error to assume so, as at lower weights, it might be that the load from pedestrians is more significant, and therefore, some less heavy materials may actually fail under less load than expected, but I did not consider this at the time.  
+![Calculations]({{ "assets/images/Truss 4.png" | relative_url }}){: banner width=100%}  
+These calculations 
