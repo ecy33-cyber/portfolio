@@ -17,8 +17,12 @@ For Statics and Mechanics of Solids (ENGRD 2020), we were asked to propose a bri
 
 My first attempt at a solution was a simple single truss in the center of the bridge. However, after researching bridge design and discussing with peers, I decided that this solution was inadequate and unnecessarily difficult to determine a reasonable design for. The reason for this was the varying lengths, weights, areas, and possibly materials of the members. A more simple solution was simply to hold all members of identical shape. As such, I determined my members to be of equal lengths, cross-sectional areas, and materials, to make calculations more simple. Duplicating the truss on both sides divides the load, so each truss need only support 15 kN of load.  
 ![Fig 1.]({{ "assets/images/Truss diagram.png" | relative_url }}){: banner width=100%}  
-After determining Fig 1. to be the most reasonable design, I began using the unit-load method to determine the vertical displacement of joint C which I reasoned would have the most displacement, as it was the furthest from either reaction force horizontally. I began by calculating the unit loads in members with a joint to the left of C, because the truss design and loading are symmetrical about joint C, so the members to the right of C would behave identically to the ones on the left.
-![Fig 2.]({{ "assets/images/truss Unit load diagram.png" | relative_url }}){: banner width=100%}
+After determining Fig 1. to be the most reasonable design, I began using the unit-load method to determine the vertical displacement of joint C which I reasoned would have the most displacement, as it was the furthest from either reaction force horizontally. I began by calculating the unit loads in members with a joint to the left of C, because the truss design and loading are symmetrical about joint C, so the members to the right of C would behave identically to the ones on the left.  
+![Fig 2.]({{ "assets/images/truss Unit load diagram.png" | relative_url }}){: banner width=100%}  
 
 Calculations:
-![]({{ "assets/images/truss Unit load diagram.png" | relative_url }}){: banner width=100%}
+![]({{ "assets/images/Calculations for unit load.png" | relative_url }}){: banner width=100%}  
+
+![Updated Unit-load diagram]({{ "assets/images/Calculations for unit load.png" | relative_url }}){: banner width=100%}
+
+Next, 
