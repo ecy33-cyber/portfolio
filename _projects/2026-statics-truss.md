@@ -14,15 +14,21 @@ For Statics and Mechanics of Solids (ENGRD 2020), we were asked to propose a bri
 3. Have a maximum deflection of no more than 25 millimeters
 4. 
 
-
-My first attempt at a solution was a simple single truss in the center of the bridge. However, after researching bridge design and discussing with peers, I decided that this solution was inadequate and unnecessarily difficult to determine a reasonable design for. The reason for this was the varying lengths, weights, areas, and possibly materials of the members. A more simple solution was simply to hold all members of identical shape. As such, I determined my members to be of equal lengths, cross-sectional areas, and materials, to make calculations more simple. Duplicating the truss on both sides divides the load, so each truss need only support 15 kN of load.  
+My plan was as follows:
+1. Use Unit-load method to determine maximum displacement of a single joint which is likely to have greatest displacement relative to constraint in terms of cross section and elasticity.
+2. Use stress equation to determine stress for a given material, in terms of cross section and density
+My first thought was to design a simple single truss in the center of the bridge. However, after researching bridge design and discussing with peers, I decided that this solution was inadequate and unnecessarily difficult to determine a reasonable design for. The reason for this was the varying lengths, weights, areas, and possibly materials of the members. A more simple solution was simply to hold all members of identical shape. As such, I determined my members to be of equal lengths, cross-sectional areas, and materials, to make calculations more simple. Duplicating the truss on both sides divides the load, so each truss need only support 15 kN of load.  
 ![Fig 1.]({{ "assets/images/Truss diagram.png" | relative_url }}){: banner width=100%}  
 After determining Fig 1. to be the most reasonable design, I began using the unit-load method to determine the vertical displacement of joint C which I reasoned would have the most displacement, as it was the furthest from either reaction force horizontally. I began by calculating the unit loads in members with a joint to the left of C, because the truss design and loading are symmetrical about joint C, so the members to the right of C would behave identically to the ones on the left.  
 ![Fig 2.]({{ "assets/images/truss Unit load diagram.png" | relative_url }}){: banner width=100%}  
 
-Calculations:
+Calculations:  
 ![]({{ "assets/images/Calculations for unit load.png" | relative_url }}){: banner width=100%}  
 
-![Updated Unit-load diagram]({{ "assets/images/Calculations for unit load.png" | relative_url }}){: banner width=100%}
+![Updated Unit-load diagram]({{ "assets/images/Calculations for unit load.png" | relative_url }}){: banner width=100%}  
 
-Next, 
+Next, I calculated the loads in all members due to the distributed 30 kN load on the ground level and the weight of the beams themselves. This was the most difficult part of the process, and likely where mistakes were introduced, which I address later.  
+Load calculations:  
+![]({{ "assets/images/load calculations 1.png" | relative_url }}){: banner width=100%}
+![]({{ "assets/images/Load calcuations 2.png" | relative_url }}){: banner width=100%}
+The next step after calculating the actual load was to calculate the deflection of point C 
