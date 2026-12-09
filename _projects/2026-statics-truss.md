@@ -30,5 +30,11 @@ Calculations:
 Next, I calculated the loads in all members due to the distributed 30 kN load on the ground level and the weight of the beams themselves. This was the most difficult part of the process, and likely where mistakes were introduced, which I address later.  
 Load calculations:  
 ![]({{ "assets/images/load calculations 1.png" | relative_url }}){: banner width=100%}
-![]({{ "assets/images/Load calcuations 2.png" | relative_url }}){: banner width=100%}
-The next step after calculating the actual load was to calculate the deflection of point C 
+![]({{ "assets/images/Load calcuations 2.png" | relative_url }}){: banner width=100%}  
+The next step after calculating the actual load was to calculate the deflection of point C. To do this, I submitted these values to a table in Desmos. As the equation for displacement is the sum of the tensions under the unit load multiplied by the actual loads on the members, divided by the modulus of elasticity and the cross-sectional area, I calculated the load due to pedestrian traffic on the bridge (P1) multiplied it by the unit loads (u1). Because the component of the load dependent on weight would change with the area and material (and therefore elasticity) I chose to separately sum and multiply these values (w1) by u1. Because all the unit values and actual loads could be represented by fractions and square roots, I suspected that, though Desmos only calculates these values with decimals, these values would be numbers easily represented by numbers and square roots. To do this, I used Microsoft Copilot to sum over the columns P1u1 of this table, as well as w1u1 to get a simpler answer. 
+These are the prompts I used and answers I received:
+![Table provided to the AI]({{ "assets/images/Table for displacements.png" | relative_url }}){: banner width=100%}
+![Table provided to the AI]({{ "assets/images/AI 1.png" | relative_url }}){: banner width=100%}
+![Table provided to the AI]({{ "assets/images/AI 2.png" | relative_url }}){: banner width=100%}
+![Table provided to the AI]({{ "assets/images/AI 3.png" | relative_url }}){: banner width=100%}
+![Table provided to the AI]({{ "assets/images/AI 4.png" | relative_url }}){: banner width=100%}
